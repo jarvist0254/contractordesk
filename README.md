@@ -2,7 +2,7 @@
 
 Line for Windows: customers, jobs, estimates, invoices, and your trade price book together.
 
-**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for product questions and discussion.
 
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-9NZQV4GSJTJH?style=flat&logo=windows)](https://apps.microsoft.com/detail/9NZQV4GSJTJH)
 [![Product Overview](https://img.shields.io/badge/JE_Horizon-Official_Website-0ea5e9?style=flat)](https://line.jehorizon.com/)
