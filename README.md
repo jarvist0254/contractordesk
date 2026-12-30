@@ -1,3 +1,33 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# 🧰 ContractorDesk (Line) by JE Horizon
+
+**Local-First Trade Contractor Back Office — Customers · Multi-Site Jobs · Price Books · Estimates · Invoices**
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9NZQV4GSJTJH-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NZQV4GSJTJH)
+[![Official Website](https://img.shields.io/badge/Website-JE_Horizon-0ea5e9?style=for-the-badge)](https://line.jehorizon.com/)
+[![Documentation](https://img.shields.io/badge/Docs-User_Guide-10b981?style=for-the-badge)](https://jehorizon.com/help/line/)
+![Privacy](https://img.shields.io/badge/Data-100%25_Local_Persistence-0f172a?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Stack-Windows_MSIX_%7C_SQLite_%7C_Optional_Web_Sync-6366f1?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Download on Microsoft Store**](https://apps.microsoft.com/detail/9NZQV4GSJTJH) · [**Product Page**](https://line.jehorizon.com/) · [**Help & Setup**](https://jehorizon.com/help/line/) · [**Installation**](docs/installation.md) · [**Architecture & Privacy**](docs/features.md) · [**Report an Issue**](../../issues)
+
+</div>
+
+```mermaid
+flowchart LR
+    CUST["Customer & Job Directory"] --> PB["Pre-Configured Trade Price Book"]
+    PB --> EST["Rapid Job Estimate"]
+    EST --> INV["One-Click Customer Invoice"]
+    INV --> DB[("100% Local ACID SQLite")]
+    DB -.->|"Optional Authenticated Sync"| WEB["line.jehorizon.com Web Desk"]
+```
+
+---
+<!-- /jeh-hero -->
+
 # ContractorDesk (Line) by JE Horizon
 
 Line for Windows: customers, jobs, estimates, invoices, and your trade price book together.
@@ -84,3 +114,20 @@ Credit applies to this public product documentation. See the repository license 
 Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
 
 [je-horizon-discord]: https://discord.gg/PtuHZDv5ju
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
