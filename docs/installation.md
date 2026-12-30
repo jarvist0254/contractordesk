@@ -1,3 +1,23 @@
+<!-- jeh-ms-store -->
+<div align="center">
+
+[![Open in Microsoft Store](https://img.shields.io/badge/🪟_Open_in_Microsoft_Store-Launch_Store_App-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NZQV4GSJTJH?launch=true&mode=full)
+[![Direct Store Installer](https://img.shields.io/badge/Get_from_Microsoft-Direct_Store_Installer-005A9E?style=for-the-badge&logo=microsoft&logoColor=white)](https://get.microsoft.com/installer/download/9NZQV4GSJTJH)
+
+[**🪟 Open in Microsoft Store App**](https://apps.microsoft.com/detail/9NZQV4GSJTJH?launch=true&mode=full) · [**⚡ Direct Store Launcher (`.exe`)**](https://get.microsoft.com/installer/download/9NZQV4GSJTJH) · [**Store Web Listing (`9NZQV4GSJTJH`)**](https://apps.microsoft.com/detail/9NZQV4GSJTJH)
+
+</div>
+
+> **Quick Launch on Windows 10/11:** Click **[🪟 Open in Microsoft Store App](https://apps.microsoft.com/detail/9NZQV4GSJTJH?launch=true&mode=full)** above, or run in PowerShell / Windows Terminal:
+> ```powershell
+> Start-Process "ms-windows-store://pdp/?ProductId=9NZQV4GSJTJH"
+> # Or install directly via WinGet:
+> winget install --id 9NZQV4GSJTJH --source msstore
+> ```
+
+---
+<!-- /jeh-ms-store -->
+
 # Installation & Setup Guide — ContractorDesk (Line) by JE Horizon
 
 ## Installing from the Microsoft Store
